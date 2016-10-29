@@ -11,9 +11,11 @@ The header contains the following information about the add-on:
 * `description` - the description of the add-on, shown in add-on list
 * `modules` - modules within the add-on. Not sure what they do, but they are required.
 * `dependencies` - other add-ons yours is dependent on. Usually used for resource packs that go with your add-on
+
 ###Modules
 Within the `modules` element, `description` `version` `uuid` and `type` are required.
 * `type` is always 'data' and is only found in behavior packs AFAIK
-##Dependencies
+
+###Dependencies
 Within the `dependencies` element, `modules` element, `description` `version` `uuid` and `type` are required.
 * `type` is usually 'resources' but possibly could be 'data' (UNTESTED)
